@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RapReal - Djonga</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="artist-hero-section">
+    <div class="artist-hero-content">
+      <h1 class="artist-main-name">Djonga</h1>
+      <p class="artist-subheading">A Voz Que Não Se Cala</p>
+    </div>
+    <div class="artist-hero-image-wrapper">
+      <img src="assets/djonga-hero.jpg" alt="Foto de destaque do Djonga" class="artist-hero-image" />
+    </div>
+  </header>
+
+  <main>
+    <section class="artist-info-section section-with-number reveal-section">
+      <div class="container">
+        <span class="section-big-number reveal-item">01</span>
+        <div class="section-content-block">
+          <h2 class="section-heading reveal-item">Sobre Djonga</h2>
+          <p class="reveal-item">Gustavo Pereira Marques, o **Djonga**, é um dos nomes mais pungentes e contestadores do rap brasileiro contemporâneo. Nascido em Belo Horizonte, Minas Gerais, Djonga se destaca por suas letras afiadas, carregadas de críticas sociais, política, racismo e experiências pessoais.</p>
+          <p class="reveal-item">Sua ascensão meteórica se deu com a autenticidade e a crueza de suas rimas, que não se esquivam de temas tabus, sempre com uma performance visceral. Djonga se tornou um símbolo de resistência e empoderamento para muitos, sendo aclamado tanto pela crítica quanto pelo público pela sua coragem lírica e inovação artística.</p>
+          <p class="reveal-item">Além de sua carreira musical, Djonga é conhecido por seu ativismo e pela maneira como usa sua plataforma para promover debates importantes. Sua discografia é um convite à reflexão e à confrontação, consolidando-o como uma voz essencial no cenário cultural do país.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="artist-discography-section section-with-number reveal-section">
+      <div class="container">
+        <span class="section-big-number reveal-item">02</span>
+        <div class="section-content-block">
+          <h2 class="section-heading reveal-item">Discografia Essencial</h2>
+          <div class="albums-grid">
+            <div class="album-item reveal-item">
+              <img src="assets/capa-heresia.jpg" alt="Capa do Álbum Heresia" />
+              <div class="album-details">
+                <h3 class="album-title">Heresia</h3>
+                <span class="album-year">(2017)</span>
+                <p class="album-description">O álbum de estreia que solidificou seu nome, com rimas ácidas e um lirismo impactante.</p>
+              </div>
+            </div>
+            <div class="album-item reveal-item">
+              <img src="assets/capa-omqqsd.jpg" alt="Capa do Álbum O Menino Que Queria Ser Deus" />
+              <div class="album-details">
+                <h3 class="album-title">O Menino Que Queria Ser Deus</h3>
+                <span class="album-year">(2018)</span>
+                <p class="album-description">Um trabalho aclamado que aprofunda as reflexões sociais e pessoais com maestria.</p>
+              </div>
+            </div>
+            <div class="album-item reveal-item">
+              <img src="assets/capa-nu.jpg" alt="Capa do Álbum Nu" />
+              <div class="album-details">
+                <h3 class="album-title">Nu</h3>
+                <span class="album-year">(2021)</span>
+                <p class="album-description">Um álbum maduro que explora vulnerabilidades e fortalezas, com sonoridades ricas e letras introspectivas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="back-to-home-nav reveal-section">
+    <a href="index.html" class="back-button reveal-item">← Voltar para a Página Principal</a>
+  </div>
+
+  <footer>
+    <div class="container reveal-section">
+      <p class="reveal-item">© 2025 RapReal. Todos os direitos reservados. Feito com a alma das ruas.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealSections = document.querySelectorAll('.reveal-section');
+      const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const itemsToReveal = entry.target.querySelectorAll('.reveal-item');
+            itemsToReveal.forEach((item, index) => {
+              item.style.animationDelay = `${index * 0.15}s`;
+              item.classList.add('is-revealed');
+            });
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+      revealSections.forEach(section => { observer.observe(section); });
+    });
+  </script>
+</body>
+</html>
