@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RapReal - Sant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="artist-hero-section">
+    <div class="artist-hero-content">
+      <h1 class="artist-main-name">Sant</h1>
+      <p class="artist-subheading">A Calma Liricidade Carioca</p>
+    </div>
+    <div class="artist-hero-image-wrapper">
+      <img src="assets/sant-hero.jpg" alt="Foto de destaque do Sant" class="artist-hero-image" />
+    </div>
+  </header>
+
+  <main>
+    <section class="artist-info-section section-with-number reveal-section">
+      <div class="container">
+        <span class="section-big-number reveal-item">01</span>
+        <div class="section-content-block">
+          <h2 class="section-heading reveal-item">Sobre Sant</h2>
+          <p class="reveal-item">Santiago Bernardo, o **Sant**, é um dos rappers mais respeitados e influentes do Rio de Janeiro, conhecido por sua voz marcante e por um lirismo que transita entre a poesia e a crônica social. Sua musicalidade é sofisticada, combinando um flow calmo e certeiro com produções que exploram jazz, soul e batidas clássicas do hip-hop.</p>
+          <p class="reveal-item">Membro da renomada **Nectar Gang**, Sant construiu uma carreira sólida, cultivando uma base de fãs fiéis que admiram sua profundidade nas letras e a qualidade impecável de suas produções. Ele se estabeleceu como um artista que prioriza a mensagem e a arte, mantendo uma essência autêntica e original.</p>
+          <p class="reveal-item">Sant representa uma vertente do rap que busca a excelência lírica e sonora, sem abrir mão da conexão com a realidade e as vivências das ruas. Seus projetos são frequentemente elogiados pela coesão e pela forma como ele consegue transmitir emoção e pensamento crítico em cada verso.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="artist-discography-section section-with-number reveal-section">
+      <div class="container">
+        <span class="section-big-number reveal-item">02</span>
+        <div class="section-content-block">
+          <h2 class="section-heading reveal-item">Discografia Essencial</h2>
+          <div class="albums-grid">
+            <div class="album-item reveal-item">
+              <img src="assets/sh.jpg" alt="Capa do Álbum O Que Separa Os Homens Dos Meninos (vol.1)" />
+              <div class="album-details">
+                <h3 class="album-title">O Que Separa Os Homens Dos Meninos (vol.1)</h3>
+                <span class="album-year">(2015)</span>
+                <p class="album-description">Um clássico moderno que mostrou a versatilidade e a profundidade de Sant.</p>
+              </div>
+            </div>
+            <div class="album-item reveal-item">
+              <img src="assets/capa-our.jpg" alt="Capa do Álbum de: para:" />
+              <div class="album-details">
+                <h3 class="album-title">de: para:</h3>
+                <span class="album-year">(2023)</span>
+                <p class="album-description">Um álbum conceitual que explora o amor e as relações com sensibilidade e lirismo.</p>
+              </div>
+            </div>
+            <div class="album-item reveal-item">
+              <img src="assets/convicto.jpg" alt="Capa do Álbum Convicto" />
+              <div class="album-details">
+                <h3 class="album-title">Convicto</h3>
+                <span class="album-year">(2024)</span>
+                <p class="album-description">Convicto é um álbum extremamente liríco e também introspectivo, caracterizado por suas reflexões maduras e o uso do BoomBap</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="back-to-home-nav reveal-section">
+    <a href="index.html" class="back-button reveal-item">← Voltar para a Página Principal</a>
+  </div>
+
+  <footer>
+    <div class="container reveal-section">
+      <p class="reveal-item">© 2025 RapReal. Todos os direitos reservados. Feito com a alma das ruas.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealSections = document.querySelectorAll('.reveal-section');
+      const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const itemsToReveal = entry.target.querySelectorAll('.reveal-item');
+            itemsToReveal.forEach((item, index) => {
+              item.style.animationDelay = `${index * 0.15}s`;
+              item.classList.add('is-revealed');
+            });
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+      revealSections.forEach(section => { observer.observe(section); });
+    });
+  </script>
+</body>
+</html>

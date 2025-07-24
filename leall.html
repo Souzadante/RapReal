@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RapReal - LEALL</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="artist-hero-section">
+    <div class="artist-hero-content">
+      <h1 class="artist-main-name">LEALL</h1>
+      <p class="artist-subheading">A Versatilidade do Rio</p>
+    </div>
+    <div class="artist-hero-image-wrapper">
+      <img src="assets/leall-hero.jpg" alt="Foto de destaque do LEALL" class="artist-hero-image" />
+    </div>
+  </header>
+
+  <main>
+    <section class="artist-info-section section-with-number reveal-section">
+      <div class="container">
+        <span class="section-big-number reveal-item">01</span>
+        <div class="section-content-block">
+          <h2 class="section-heading reveal-item">Sobre LEALL</h2>
+          <p class="reveal-item">Leandro de Lima, mais conhecido como **LEALL**, é um dos nomes que representam a efervescência do rap carioca. Com um estilo versátil que transita entre o drill, trap e o rap mais tradicional, LEALL se destaca pela sua originalidade e pela capacidade de se adaptar a diferentes sonoridades, sempre mantendo a autenticidade de suas letras.</p>
+          <p class="reveal-item">Sua ascensão no cenário musical é marcada por um flow característico e por narrativas que refletem a realidade das ruas do Rio de Janeiro, abordando temas como a vida na comunidade, ambições e superação. LEALL rapidamente conquistou uma base de fãs engajada, que se identifica com sua lírica crua e sua energia contagiante.</p>
+          <p class="reveal-item">Parte do coletivo "Recayd Mob" e também com uma carreira solo expressiva, LEALL é um artista que não para de crescer, sempre buscando novas experimentações e consolidando seu nome como uma das promessas e realidades do rap nacional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="artist-discography-section section-with-number reveal-section">
+      <div class="container">
+        <span class="section-big-number reveal-item">02</span>
+        <div class="section-content-block">
+          <h2 class="section-heading reveal-item">Discografia Essencial</h2>
+          <div class="albums-grid">
+            <div class="album-item reveal-item">
+              <img src="assets/eatc.jpg" alt="Capa do Eu Ainda Tenho Coração" />
+              <div class="album-details">
+                <h3 class="album-title">Eu Ainda Tenho Coração</h3>
+                <span class="album-year">(2023)</span>
+                <p class="album-description">Sua principal obra, trazendo uma variedade de ritmos impressionante e consolidando seu espaço como um dos principais artistas do Rio de Janeiro </p>
+              </div>
+            </div>
+            <div class="album-item reveal-item">
+              <img src="assets/EaM.jpg" alt="Capa do Álbum Esculpido a Machado" />
+              <div class="album-details">
+                <h3 class="album-title">Esculpido a Machado</h3>
+                <span class="album-year">(2021)</span>
+                <p class="album-description">Primeiro álbum de LEALL, característco por suas profundas críticas sociais e um relato sobre a sua vivência nas ruas</p>
+              </div>
+            </div>
+            <div class="album-item reveal-item">
+              <img src="assets/radar.jpg" alt="Capa do Single LEALL On The Radar Freestyle." />
+              <div class="album-details">
+                <h3 class="album-title">LEALL On The Radar Freestyle.</h3>
+                <span class="album-year">(2025)</span>
+                <p class="album-description">Single que mostra a versatilidade de LEALL e sua alta capacidade de improviso.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="back-to-home-nav reveal-section">
+    <a href="index.html" class="back-button reveal-item">← Voltar para a Página Principal</a>
+  </div>
+
+  <footer>
+    <div class="container reveal-section">
+      <p class="reveal-item">© 2025 RapReal. Todos os direitos reservados. Feito com a alma das ruas.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealSections = document.querySelectorAll('.reveal-section');
+      const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const itemsToReveal = entry.target.querySelectorAll('.reveal-item');
+            itemsToReveal.forEach((item, index) => {
+              item.style.animationDelay = `${index * 0.15}s`;
+              item.classList.add('is-revealed');
+            });
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+      revealSections.forEach(section => { observer.observe(section); });
+    });
+  </script>
+</body>
+</html>

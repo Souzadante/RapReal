@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RapReal - Pecaos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="artist-hero-section">
+    <div class="artist-hero-content">
+      <h1 class="artist-main-name">Pecaos</h1>
+      <p class="artist-subheading">A Força da Nova Geração</p>
+    </div>
+    <div class="artist-hero-image-wrapper">
+      <img src="assets/pecaos-hero.jpg" alt="Foto de destaque do Pecaos" class="artist-hero-image" />
+    </div>
+  </header>
+
+  <main>
+    <section class="artist-info-section section-with-number reveal-section">
+      <div class="container">
+        <span class="section-big-number reveal-item">01</span>
+        <div class="section-content-block">
+          <h2 class="section-heading reveal-item">Sobre Pecaos</h2>
+          <p class="reveal-item">Pecaos, um dos talentos emergentes do rap brasileiro, vem conquistando espaço com sua originalidade e flow único. Representante da nova safra de artistas, ele traz em suas músicas uma mistura de vivências urbanas, críticas sociais e reflexões sobre a juventude contemporânea.</p>
+          <p class="reveal-item">Com uma sonoridade que mescla elementos do trap e do rap clássico, Pecaos se destaca pela autenticidade e pela forma como conecta suas rimas a batidas envolventes. Seu trabalho reflete a energia e a criatividade da nova geração, buscando inovar sem perder a essência das ruas.</p>
+          <p class="reveal-item">Apesar de ser um nome mais recente no cenário, Pecaos já demonstra um potencial imenso, com faixas que ressoam com o público jovem e mostram sua capacidade de se expressar de forma relevante e impactante. Sua jornada é um exemplo do dinamismo e da constante renovação do rap nacional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="artist-discography-section section-with-number reveal-section">
+      <div class="container">
+        <span class="section-big-number reveal-item">02</span>
+        <div class="section-content-block">
+          <h2 class="section-heading reveal-item">Discografia Essencial</h2>
+          <div class="albums-grid">
+            <div class="album-item reveal-item">
+              <img src="assets/kairos.jpg" alt="Capa do Álbum Kairós" />
+              <div class="album-details">
+                <h3 class="album-title">Kairós</h3>
+                <span class="album-year">(2024)</span>
+                <p class="album-description">Seu principal projeto atualmente, que ressalta a intensidade e o estilo do artista.</p>
+              </div>
+            </div>
+            <div class="album-item reveal-item">
+              <img src="assets/pmmsv.jpg" alt="Capa do Álbum Parece Morte, Mas É Só a Vida" />
+              <div class="album-details">
+                <h3 class="album-title">Parece Morte, Mas É Só a Vida</h3>
+                <span class="album-year">(2023)</span>
+                <p class="album-description">Álbum que solidificou sua sonoridade, com faixas que se tornaram destaque no cenário.</p>
+              </div>
+            </div>
+            <div class="album-item reveal-item">
+              <img src="assets/smz.jpg" alt="Capa do Single Minha Zona" />
+              <div class="album-details">
+                <h3 class="album-title">Minha Zona</h3>
+                <span class="album-year">(2023)</span>
+                <p class="album-description">Um single recente que demonstra a evolução e o amadurecimento musical de Pecaos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="back-to-home-nav reveal-section">
+    <a href="index.html" class="back-button reveal-item">← Voltar para a Página Principal</a>
+  </div>
+
+  <footer>
+    <div class="container reveal-section">
+      <p class="reveal-item">© 2025 RapReal. Todos os direitos reservados. Feito com a alma das ruas.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealSections = document.querySelectorAll('.reveal-section');
+      const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const itemsToReveal = entry.target.querySelectorAll('.reveal-item');
+            itemsToReveal.forEach((item, index) => {
+              item.style.animationDelay = `${index * 0.15}s`;
+              item.classList.add('is-revealed');
+            });
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+      revealSections.forEach(section => { observer.observe(section); });
+    });
+  </script>
+</body>
+</html>
