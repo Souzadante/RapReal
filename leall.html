@@ -25,13 +25,13 @@
         <div class="section-content-block">
           <h2 class="section-heading reveal-item">Sobre LEALL</h2>
           <p class="reveal-item">
-            Arthur de Jesus Leal, conhecido artisticamente como LEALL, é um rapper carioca nascido e criado no Rio de Janeiro. Com apenas 19 anos, ele se destaca por suas letras intensas e conscientes, que abordam temas como violência, desigualdade social e questões raciais, refletindo sua vivência nas periferias da cidade. Sua música é uma expressão crua e honesta da realidade urbana, marcada por um lirismo visceral e um flow afiado.
+            Arthur de Jesus Leal, conhecido artisticamente como LEALL, é um rapper carioca de 23 anos, nascido e criado no Rio de Janeiro. Sua música traduz com autenticidade a realidade das periferias cariocas, trazendo letras que abordam temas como violência, desigualdade social, racismo e as batalhas do cotidiano. Com um flow marcante e uma versatilidade que transita entre o drill, trap e rap tradicional, LEALL vem conquistando seu espaço com uma voz que carrega emoção e contundência.
           </p>
           <p class="reveal-item">
-            O álbum de estreia de LEALL, Esculpido a Machado (2021), é uma obra que mergulha profundamente nas experiências e desafios enfrentados por jovens negros na periferia carioca. Com faixas como "Encomenda" e "Posso Mudar Meu Destino", o álbum ganhou destaque por sua autenticidade e pela forma como aborda questões sociais de maneira direta e impactante.
+            Seu álbum de estreia, <em>Esculpido a Machado</em> (2021), é um mergulho profundo nas experiências e desafios da juventude negra das favelas do Rio. Com faixas impactantes como "Encomenda" e "Posso Mudar Meu Destino", o trabalho se destaca por sua honestidade brutal e crítica social aguçada, consolidando LEALL como um dos nomes mais promissores da cena nacional.
           </p>
           <p class="reveal-item">
-            Além de sua carreira solo, LEALL é conhecido por sua contribuição significativa para a cena do rap nacional. Sua música não apenas entretém, mas também provoca reflexão e diálogo sobre as realidades enfrentadas por muitos jovens nas periferias do Brasil, consolidando seu lugar como uma voz emergente e importante no rap brasileiro contemporâneo.
+            Além da carreira solo, LEALL é integrante ativo do coletivo Recayd Mob, um dos grupos mais influentes do rap carioca contemporâneo. Ele continua evoluindo e experimentando sonoridades, sempre mantendo a raiz periférica e a consciência social presentes em suas letras, inspirando uma geração que busca voz e representatividade no hip-hop brasileiro.
           </p>
         </div>
       </div>
@@ -72,3 +72,35 @@
       </div>
     </section>
   </main>
+
+  <div class="back-to-home-nav reveal-section">
+    <a href="index.html" class="back-button reveal-item">← Voltar para a Página Principal</a>
+  </div>
+
+  <footer>
+    <div class="container reveal-section">
+      <p class="reveal-item">© 2025 RapReal. Todos os direitos reservados. Feito com a alma das ruas.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealSections = document.querySelectorAll('.reveal-section');
+      const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const itemsToReveal = entry.target.querySelectorAll('.reveal-item');
+            itemsToReveal.forEach((item, index) => {
+              item.style.animationDelay = `${index * 0.15}s`;
+              item.classList.add('is-revealed');
+            });
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+      revealSections.forEach(section => { observer.observe(section); });
+    });
+  </script>
+</body>
+</html>
