@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RapReal - BK</title>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -24,9 +24,9 @@
         <span class="section-big-number reveal-item">01</span>
         <div class="section-content-block">
           <h2 class="section-heading reveal-item">Sobre BK</h2>
-          <p class="reveal-item">Abebe Bikila Costa Santos, conhecido como BK’, é um dos nomes mais respeitados e influentes do rap brasileiro. Nascido e criado na Cidade de Deus (RJ), ele representa a força, a consciência e a profundidade da arte vinda da periferia. Seu nome é uma homenagem ao maratonista etíope Abebe Bikila — símbolo de resistência negra — e sua música carrega o mesmo espírito: coragem, ancestralidade e verdade.</p>
-          <p class="reveal-item">Muito além dos álbuns, BK’ se tornou referência por sua visão artística, seu compromisso com a cultura hip-hop e sua postura firme como voz ativa da juventude negra. Suas letras misturam crítica social, introspecção e lirismo urbano, tocando tanto as dores quanto as glórias de quem vive às margens do centro.</p>
-          <p class="reveal-item">Fundador do selo Gigantes, ex-integrante do coletivo Nectar Gang e um dos pilares da Pirâmide Perdida, BK’ transformou sua trajetória pessoal em influência cultural. Sua presença é essencial para entender não só o presente do rap, mas o que ele ainda pode ser.</p>
+          <p class="reveal-item">Abebe Bikila Costa Santos, mais conhecido como BK, é um dos nomes mais respeitados e influentes do rap brasileiro contemporâneo. Nascido e criado na Cidade de Deus, Rio de Janeiro, BK carrega em seu nome uma homenagem ao maratonista etíope Abebe Bikila, símbolo de resistência negra, e em sua música reflete essa força ancestral com uma lírica carregada de consciência, coragem e verdade.</p>
+          <p class="reveal-item">Sua obra é marcada pela fusão entre o lirismo sofisticado e a crueza das ruas, traduzindo em versos as dores, as lutas e as vitórias da periferia carioca. BK não é apenas um rapper; é um cronista da realidade, um porta-voz da juventude negra que se reconhece em suas rimas. Seu compromisso com a cultura hip-hop vai além da música, sendo uma voz ativa na valorização das raízes e da identidade do movimento.</p>
+          <p class="reveal-item">Como fundador do selo Gigantes e integrante fundamental da Pirâmide Perdida, BK transformou sua trajetória pessoal em uma influência cultural sólida, ajudando a moldar o cenário do rap nacional e ampliando as possibilidades artísticas do gênero. Sua música é uma construção poética e política, que respeita a tradição do rap consciente ao mesmo tempo em que se reinventa para o presente e o futuro.</p>
         </div>
       </div>
     </section>
@@ -85,7 +85,7 @@
       const observerOptions = {
         root: null,
         rootMargin: '0px',
-        threshold: 0.1 // O item se torna visível quando 10% dele está na viewport
+        threshold: 0.1
       };
 
       const observer = new IntersectionObserver((entries, observer) => {
@@ -93,10 +93,10 @@
           if (entry.isIntersecting) {
             const itemsToReveal = entry.target.querySelectorAll('.reveal-item');
             itemsToReveal.forEach((item, index) => {
-              item.style.animationDelay = `${index * 0.15}s`; // Pequeno delay para efeito cascata
+              item.style.animationDelay = `${index * 0.15}s`;
               item.classList.add('is-revealed');
             });
-            observer.unobserve(entry.target); // Deixa de observar depois de revelar
+            observer.unobserve(entry.target);
           }
         });
       }, observerOptions);
