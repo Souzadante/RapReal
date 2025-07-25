@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RapReal - LEALL</title>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">  
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -24,9 +24,15 @@
         <span class="section-big-number reveal-item">01</span>
         <div class="section-content-block">
           <h2 class="section-heading reveal-item">Sobre LEALL</h2>
-          <p class="reveal-item">Arthur de Jesus Leal, conhecido artisticamente como LEALL, é um rapper carioca nascido e criado no Rio de Janeiro. Com apenas 19 anos, ele se destaca por suas letras intensas e conscientes, que abordam temas como violência, desigualdade social e questões raciais, refletindo sua vivência nas periferias da cidade. Sua música é uma expressão crua e honesta da realidade urbana, marcada por um lirismo visceral e um flow afiado.</p>
-          <p class="reveal-item">O álbum de estreia de LEALL, <em>Esculpido a Machado</em> (2021), é uma obra que mergulha profundamente nas experiências e desafios enfrentados por jovens negros na periferia carioca. Com faixas como "Encomenda" e "Posso Mudar Meu Destino", o álbum ganhou destaque por sua autenticidade e pela forma como aborda questões sociais de maneira direta e impactante.</p>
-          <p class="reveal-item">Além de sua carreira solo, LEALL é conhecido por sua contribuição significativa para a cena do rap nacional. Sua música não apenas entretém, mas também provoca reflexão e diálogo sobre as realidades enfrentadas por muitos jovens nas periferias do Brasil.</p>
+          <p class="reveal-item">
+            Arthur de Jesus Leal, conhecido artisticamente como LEALL, é um rapper carioca nascido e criado no Rio de Janeiro. Com apenas 19 anos, ele se destaca por suas letras intensas e conscientes, que abordam temas como violência, desigualdade social e questões raciais, refletindo sua vivência nas periferias da cidade. Sua música é uma expressão crua e honesta da realidade urbana, marcada por um lirismo visceral e um flow afiado.
+          </p>
+          <p class="reveal-item">
+            O álbum de estreia de LEALL, Esculpido a Machado (2021), é uma obra que mergulha profundamente nas experiências e desafios enfrentados por jovens negros na periferia carioca. Com faixas como "Encomenda" e "Posso Mudar Meu Destino", o álbum ganhou destaque por sua autenticidade e pela forma como aborda questões sociais de maneira direta e impactante.
+          </p>
+          <p class="reveal-item">
+            Além de sua carreira solo, LEALL é conhecido por sua contribuição significativa para a cena do rap nacional. Sua música não apenas entretém, mas também provoca reflexão e diálogo sobre as realidades enfrentadas por muitos jovens nas periferias do Brasil, consolidando seu lugar como uma voz emergente e importante no rap brasileiro contemporâneo.
+          </p>
         </div>
       </div>
     </section>
@@ -42,7 +48,7 @@
               <div class="album-details">
                 <h3 class="album-title">Eu Ainda Tenho Coração</h3>
                 <span class="album-year">(2023)</span>
-                <p class="album-description">Sua principal obra, trazendo uma variedade de ritmos impressionante e consolidando seu espaço como um dos principais artistas do Rio de Janeiro.</p>
+                <p class="album-description">Sua principal obra, trazendo uma variedade de ritmos impressionante e consolidando seu espaço como um dos principais artistas do Rio de Janeiro </p>
               </div>
             </div>
             <div class="album-item reveal-item">
@@ -50,7 +56,7 @@
               <div class="album-details">
                 <h3 class="album-title">Esculpido a Machado</h3>
                 <span class="album-year">(2021)</span>
-                <p class="album-description">Primeiro álbum de LEALL, característico por suas profundas críticas sociais e um relato sobre a sua vivência nas ruas.</p>
+                <p class="album-description">Primeiro álbum de LEALL, característco por suas profundas críticas sociais e um relato sobre a sua vivência nas ruas</p>
               </div>
             </div>
             <div class="album-item reveal-item">
@@ -66,35 +72,3 @@
       </div>
     </section>
   </main>
-
-  <div class="back-to-home-nav reveal-section">
-    <a href="index.html" class="back-button reveal-item">← Voltar para a Página Principal</a>
-  </div>
-
-  <footer>
-    <div class="container reveal-section">
-      <p class="reveal-item">© 2025 RapReal. Todos os direitos reservados. Feito com a alma das ruas.</p>
-    </div>
-  </footer>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const revealSections = document.querySelectorAll('.reveal-section');
-      const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
-      const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const itemsToReveal = entry.target.querySelectorAll('.reveal-item');
-            itemsToReveal.forEach((item, index) => {
-              item.style.animationDelay = `${index * 0.15}s`;
-              item.classList.add('is-revealed');
-            });
-            observer.unobserve(entry.target);
-          }
-        });
-      }, observerOptions);
-      revealSections.forEach(section => { observer.observe(section); });
-    });
-  </script>
-</body>
-</html>
