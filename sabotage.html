@@ -4,98 +4,100 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RapReal - Sabotage</title>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <meta name="description" content="Sabotage: biografia e discografia essencial no RapReal, o portal do rap nacional." />
+  <meta name="theme-color" content="#0f0f0f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RapReal - Sabotage" />
+  <meta property="og:description" content="Sabotage: biografia e discografia essencial no RapReal, o portal do rap nacional." />
+  <meta property="og:locale" content="pt_BR" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%238A2BE2'/%3E%3Ctext x='32' y='46' font-size='38' text-anchor='middle' fill='white' font-family='Arial Black,Arial,sans-serif'%3ER%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" />
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <header class="artist-hero-section">
+<body class="artist">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <nav class="site-nav" aria-label="Navegação principal">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="RapReal, página principal">RapReal</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#artistas">Artistas</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="artist-hero">
     <div class="artist-hero-content">
-      <h1 class="artist-main-name">Sabotage</h1>
-      <p class="artist-subheading">O Maestro do Canão</p>
+      <h1 class="artist-name">Sabotage</h1>
+      <p class="artist-sub">O Maestro do Canão</p>
     </div>
     <div class="artist-hero-image-wrapper">
       <img src="assets/sabotage-hero.jpg" alt="Foto de destaque do Sabotage" class="artist-hero-image" />
     </div>
   </header>
 
-  <main>
-    <section class="artist-info-section section-with-number reveal-section">
-      <div class="container">
-        <span class="section-big-number reveal-item">01</span>
-        <div class="section-content-block">
-          <h2 class="section-heading reveal-item">Sobre Sabotage</h2>
-          <p class="reveal-item">Mauro Mateus dos Santos, artisticamente conhecido como Sabotage, cresceu na comunidade do Canão, no extremo sul de São Paulo, e encontrou no rap seu instrumento de resistência e expressão. Desde cedo, transformou as dificuldades da vida na periferia em narrativas poéticas, usando versos carregados de urgência e esperança para dar voz a quem nem sempre é ouvido.</p>
-          <p class="reveal-item">Sua genialidade residia na capacidade de ser ao mesmo tempo cronista e poeta: em suas letras, a crueza da realidade se mistura a metáforas poderosas, criando um retrato sensível da desigualdade, da violência urbana e da busca incessante por dignidade. Sabotage tinha um flow único – calmo, mas pontuado por uma força interior que reverberava a cada palavra, conectando-o profundamente ao público.</p>
-          <p class="reveal-item">Além de seu impacto na música, ele expandiu seu legado atuando como ator e roteirista em produções que valorizavam a cultura periférica. Seu carisma e autenticidade lhe renderam o título de “Maestro do Canão”, símbolo de orgulho para gerações que viram nele um exemplo de superação e talento.</p>
-          <p class="reveal-item">Mesmo após seu falecimento em janeiro de 2003, o legado de Mauro Mateus dos Santos continua vivo: cada álbum e cada verso seu ecoam como hinos de resistência, inspirando novos artistas e provando que o rap pode ser uma poderosa ferramenta de transformação social.</p>
+  <main id="conteudo">
+    <section class="artist-section artist-info" aria-labelledby="t-sobre">
+      <div class="container section-grid">
+        <span class="section-big-number" aria-hidden="true">01</span>
+        <div class="section-content-block reveal">
+          <h2 class="section-heading" id="t-sobre">Sobre Sabotage</h2>
+          <p>Mauro Mateus dos Santos, artisticamente conhecido como Sabotage, cresceu na comunidade do Canão, no extremo sul de São Paulo, e encontrou no rap seu instrumento de resistência e expressão. Desde cedo, transformou as dificuldades da vida na periferia em narrativas poéticas, usando versos carregados de urgência e esperança para dar voz a quem nem sempre é ouvido.</p>
+          <p>Sua genialidade residia na capacidade de ser ao mesmo tempo cronista e poeta: em suas letras, a crueza da realidade se mistura a metáforas poderosas, criando um retrato sensível da desigualdade, da violência urbana e da busca incessante por dignidade. Sabotage tinha um flow único – calmo, mas pontuado por uma força interior que reverberava a cada palavra, conectando-o profundamente ao público.</p>
+          <p>Além de seu impacto na música, ele expandiu seu legado atuando como ator e roteirista em produções que valorizavam a cultura periférica. Seu carisma e autenticidade lhe renderam o título de “Maestro do Canão”, símbolo de orgulho para gerações que viram nele um exemplo de superação e talento.</p>
+          <p>Mesmo após seu falecimento em janeiro de 2003, o legado de Mauro Mateus dos Santos continua vivo: cada álbum e cada verso seu ecoam como hinos de resistência, inspirando novos artistas e provando que o rap pode ser uma poderosa ferramenta de transformação social.</p>
         </div>
       </div>
     </section>
 
-    <section class="artist-discography-section section-with-number reveal-section">
-      <div class="container">
-        <span class="section-big-number reveal-item">02</span>
+    <section class="artist-section artist-discography" aria-labelledby="t-disco">
+      <div class="container section-grid">
+        <span class="section-big-number" aria-hidden="true">02</span>
         <div class="section-content-block">
-          <h2 class="section-heading reveal-item">Discografia Essencial</h2>
-          <div class="albums-grid">
-            <div class="album-item reveal-item">
-              <img src="assets/rapécompromisso.jpg" alt="Capa do Álbum Rap é Compromisso!" />
+          <h2 class="section-heading reveal" id="t-disco">Discografia Essencial</h2>
+          <div class="albums-grid reveal">
+            <article class="album-item">
+              <img src="assets/rapécompromisso.jpg" alt="Capa do álbum Rap é Compromisso!" loading="lazy" decoding="async" />
               <div class="album-details">
                 <h3 class="album-title">Rap é Compromisso!</h3>
-                <span class="album-year">(2000)</span>
+                <p class="album-year"><span class="visually-hidden">Lançado em </span>2000</p>
                 <p class="album-description">Álbum de estreia que definiu o tom do rap periférico, com faixas que se tornaram clássicas.</p>
               </div>
-            </div>
-            <div class="album-item reveal-item">
-              <img src="assets/sabotage.jpg" alt="Capa do Álbum Sabotage" />
+            </article>
+            <article class="album-item">
+              <img src="assets/sabotage.jpg" alt="Capa do álbum Sabotage" loading="lazy" decoding="async" />
               <div class="album-details">
                 <h3 class="album-title">Sabotage</h3>
-                <span class="album-year">(2016)</span>
+                <p class="album-year"><span class="visually-hidden">Lançado em </span>2016</p>
                 <p class="album-description">Coletânea póstuma que reúne gravações inéditas e reforça sua visão artística.</p>
               </div>
-            </div>
-            <div class="album-item reveal-item">
-              <img src="assets/50.jpg" alt="Capa do Álbum Sabotage 50" />
+            </article>
+            <article class="album-item">
+              <img src="assets/50.jpg" alt="Capa do álbum Sabotage 50" loading="lazy" decoding="async" />
               <div class="album-details">
                 <h3 class="album-title">Sabotage 50</h3>
-                <span class="album-year">(2024)</span>
+                <p class="album-year"><span class="visually-hidden">Lançado em </span>2024</p>
                 <p class="album-description">Homenagem aos 50 anos de seu nascimento, celebrando seu impacto cultural.</p>
               </div>
-            </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <div class="back-to-home-nav reveal-section">
-    <a href="index.html" class="back-button reveal-item">← Voltar para a Página Principal</a>
+  <div class="back-to-home-nav">
+    <a href="index.html" class="back-button">← Voltar para a Página Principal</a>
   </div>
 
-  <footer>
-    <div class="container reveal-section">
-      <p class="reveal-item">© 2025 RapReal. Todos os direitos reservados. Feito com a alma das ruas.</p>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 RapReal. Todos os direitos reservados. Feito com a alma das ruas.</p>
     </div>
   </footer>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const revealSections = document.querySelectorAll('.reveal-section');
-      const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
-      const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const itemsToReveal = entry.target.querySelectorAll('.reveal-item');
-            itemsToReveal.forEach((item, index) => {
-              item.style.animationDelay = `${index * 0.15}s`;
-              item.classList.add('is-revealed');
-            });
-            observer.unobserve(entry.target);
-          }
-        });
-      }, observerOptions);
-      revealSections.forEach(section => { observer.observe(section); });
-    });
-  </script>
 </body>
 </html>
