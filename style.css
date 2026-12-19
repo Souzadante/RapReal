@@ -122,6 +122,7 @@ img { display: block; max-width: 100%; }
 .nav-links {
   display: flex;
   gap: 1.5rem;
+  position: relative;   /* offsetLeft dos links e relativo ao menu */
   list-style: none;
   overflow-x: auto;
   scrollbar-width: none;
@@ -424,7 +425,7 @@ h2::after {
 
 .albums-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
   gap: 2rem;
 }
 
