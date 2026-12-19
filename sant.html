@@ -4,97 +4,99 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RapReal - Sant</title>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <meta name="description" content="Sant: biografia e discografia essencial no RapReal, o portal do rap nacional." />
+  <meta name="theme-color" content="#0f0f0f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RapReal - Sant" />
+  <meta property="og:description" content="Sant: biografia e discografia essencial no RapReal, o portal do rap nacional." />
+  <meta property="og:locale" content="pt_BR" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%238A2BE2'/%3E%3Ctext x='32' y='46' font-size='38' text-anchor='middle' fill='white' font-family='Arial Black,Arial,sans-serif'%3ER%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" />
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <header class="artist-hero-section">
+<body class="artist">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <nav class="site-nav" aria-label="Navegação principal">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="RapReal, página principal">RapReal</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#artistas">Artistas</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="artist-hero">
     <div class="artist-hero-content">
-      <h1 class="artist-main-name">Sant</h1>
-      <p class="artist-subheading">O Mundo ao Norte</p>
+      <h1 class="artist-name">Sant</h1>
+      <p class="artist-sub">O Mundo ao Norte</p>
     </div>
     <div class="artist-hero-image-wrapper">
       <img src="assets/sant-hero.jpg" alt="Foto de destaque do Sant" class="artist-hero-image" />
     </div>
   </header>
 
-  <main>
-    <section class="artist-info-section section-with-number reveal-section">
-      <div class="container">
-        <span class="section-big-number reveal-item">01</span>
-        <div class="section-content-block">
-          <h2 class="section-heading reveal-item">Sobre Sant</h2>
-          <p class="reveal-item">Sant’Clair Araújo Alves de Souza, artisticamente conhecido como Sant, é a personificação do rap como arte contemplativa e transformadora. Crescido em Pilares, na zona norte do Rio, ele absorveu desde cedo o pulsar da comunidade — as rodas de conversa, o canto dos anzóis e a resistência cotidiana — e traduziu tudo isso em versos que soam como poesia em movimento. A genialidade de Sant está na maneira como ele transforma o silêncio em parte da música: seus flows são contidos, precisos, quase sussurrados, criando momentos de pausa que fazem cada palavra ecoar com mais solenidade.</p>
-          <p class="reveal-item">Sua lírica não se limita a narrar realidades; ela convoca o ouvinte a uma jornada interior. Em vez de expor angústias de forma explícita, Sant deixa espaços para que cada um preencha suas próprias experiências, como se suas músicas fossem espelhos poéticos. Temas como fé, identidade e superação surgem não como tópicos, mas como atmosferas sensoriais — você sente o peso da saudade, o calor da esperança, a luta pela dignidade, sem precisar de explicações.</p>
-          <p class="reveal-item">Na cena, Sant ocupa um lugar único: ele não busca o palco com gritos estrondosos, mas constrói uma presença que se faz sentir em silêncio, no olhar atento do público. Sua importância vai além dos palcos e playlists: ele inspirou uma geração a valorizar a delicadeza da palavra e a força da introspecção, mostrando que o rap pode ser tão potente em seu recato quanto em seu clamor. Sant é a prova viva de que a genialidade artística pode se manifestar na simplicidade, revelando ideias e emoções poderosas em cada compasso.</p>
+  <main id="conteudo">
+    <section class="artist-section artist-info" aria-labelledby="t-sobre">
+      <div class="container section-grid">
+        <span class="section-big-number" aria-hidden="true">01</span>
+        <div class="section-content-block reveal">
+          <h2 class="section-heading" id="t-sobre">Sobre Sant</h2>
+          <p>Sant’Clair Araújo Alves de Souza, artisticamente conhecido como Sant, é a personificação do rap como arte contemplativa e transformadora. Crescido em Pilares, na zona norte do Rio, ele absorveu desde cedo o pulsar da comunidade — as rodas de conversa, o canto dos anzóis e a resistência cotidiana — e traduziu tudo isso em versos que soam como poesia em movimento. A genialidade de Sant está na maneira como ele transforma o silêncio em parte da música: seus flows são contidos, precisos, quase sussurrados, criando momentos de pausa que fazem cada palavra ecoar com mais solenidade.</p>
+          <p>Sua lírica não se limita a narrar realidades; ela convoca o ouvinte a uma jornada interior. Em vez de expor angústias de forma explícita, Sant deixa espaços para que cada um preencha suas próprias experiências, como se suas músicas fossem espelhos poéticos. Temas como fé, identidade e superação surgem não como tópicos, mas como atmosferas sensoriais — você sente o peso da saudade, o calor da esperança, a luta pela dignidade, sem precisar de explicações.</p>
+          <p>Na cena, Sant ocupa um lugar único: ele não busca o palco com gritos estrondosos, mas constrói uma presença que se faz sentir em silêncio, no olhar atento do público. Sua importância vai além dos palcos e playlists: ele inspirou uma geração a valorizar a delicadeza da palavra e a força da introspecção, mostrando que o rap pode ser tão potente em seu recato quanto em seu clamor. Sant é a prova viva de que a genialidade artística pode se manifestar na simplicidade, revelando ideias e emoções poderosas em cada compasso.</p>
         </div>
       </div>
     </section>
 
-    <section class="artist-discography-section section-with-number reveal-section">
-      <div class="container">
-        <span class="section-big-number reveal-item">02</span>
+    <section class="artist-section artist-discography" aria-labelledby="t-disco">
+      <div class="container section-grid">
+        <span class="section-big-number" aria-hidden="true">02</span>
         <div class="section-content-block">
-          <h2 class="section-heading reveal-item">Discografia Essencial</h2>
-          <div class="albums-grid">
-            <div class="album-item reveal-item">
-              <img src="assets/sh.jpg" alt="Capa do Álbum O Que Separa Os Homens Dos Meninos (vol.1)" />
+          <h2 class="section-heading reveal" id="t-disco">Discografia Essencial</h2>
+          <div class="albums-grid reveal">
+            <article class="album-item">
+              <img src="assets/sh.jpg" alt="Capa do álbum O Que Separa Os Homens Dos Meninos (vol.1)" loading="lazy" decoding="async" />
               <div class="album-details">
                 <h3 class="album-title">O Que Separa Os Homens Dos Meninos (vol.1)</h3>
-                <span class="album-year">(2015)</span>
+                <p class="album-year"><span class="visually-hidden">Lançado em </span>2015</p>
                 <p class="album-description">Um clássico moderno que apresentou sua sensibilidade lírica e intimismo.</p>
               </div>
-            </div>
-            <div class="album-item reveal-item">
-              <img src="assets/capa-our.jpg" alt="Capa do Álbum de: para:" />
+            </article>
+            <article class="album-item">
+              <img src="assets/capa-our.jpg" alt="Capa do álbum de: para:" loading="lazy" decoding="async" />
               <div class="album-details">
                 <h3 class="album-title">de: para:</h3>
-                <span class="album-year">(2023)</span>
+                <p class="album-year"><span class="visually-hidden">Lançado em </span>2023</p>
                 <p class="album-description">Álbum conceitual que mescla amor, espiritualidade e cotidiano com lirismo refinado.</p>
               </div>
-            </div>
-            <div class="album-item reveal-item">
-              <img src="assets/convicto.jpg" alt="Capa do Álbum Convicto" />
+            </article>
+            <article class="album-item">
+              <img src="assets/convicto.jpg" alt="Capa do álbum Convicto" loading="lazy" decoding="async" />
               <div class="album-details">
                 <h3 class="album-title">Convicto</h3>
-                <span class="album-year">(2024)</span>
+                <p class="album-year"><span class="visually-hidden">Lançado em </span>2024</p>
                 <p class="album-description">Projeto introspectivo onde Sant aprofunda temas de fé, identidade e resiliência.</p>
               </div>
-            </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <div class="back-to-home-nav reveal-section">
-    <a href="index.html" class="back-button reveal-item">← Voltar para a Página Principal</a>
+  <div class="back-to-home-nav">
+    <a href="index.html" class="back-button">← Voltar para a Página Principal</a>
   </div>
 
-  <footer>
-    <div class="container reveal-section">
-      <p class="reveal-item">© 2025 RapReal. Todos os direitos reservados. Feito com a alma das ruas.</p>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 RapReal. Todos os direitos reservados. Feito com a alma das ruas.</p>
     </div>
   </footer>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const revealSections = document.querySelectorAll('.reveal-section');
-      const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
-      const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const itemsToReveal = entry.target.querySelectorAll('.reveal-item');
-            itemsToReveal.forEach((item, index) => {
-              item.style.animationDelay = `${index * 0.15}s`;
-              item.classList.add('is-revealed');
-            });
-            observer.unobserve(entry.target);
-          }
-        });
-      }, observerOptions);
-      revealSections.forEach(section => { observer.observe(section); });
-    });
-  </script>
 </body>
 </html>
